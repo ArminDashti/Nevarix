@@ -20,7 +20,6 @@ nevarix-webui/node_modules/typescript/lib/typescript.js
 # (paths appended by commit-push-to-github)
 
 # Auto-managed: files larger than 5 MB
-.gitnexus/lbug
 
 # hygiene
 node_modules/
@@ -40,7 +39,6 @@ coverage/
 *.zip
 *.7z
 graphify-out/
-.gitnexus/
 !.env.example
 /.cursor/skills/caveman-setup/SKILL.md
 .agents/
